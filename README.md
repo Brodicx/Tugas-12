@@ -118,9 +118,8 @@ WebSockets
 1. *"Hey Google, nyalakan lampu."* → LED `D2` menyala dan kartu **Lampu Utama** di `index.html` menjadi **ON**.
 2. *"Hey Google, matikan lampu."* → LED `D2` padam dan kartu berubah menjadi **OFF**.
 3. *"Hey Google, buka tirai."* / *"tutup tirai."* → Servo `D26` bergerak ke `90°` / `0°`.
-4. *"Hey Google, nyalakan AC."* / *"nyalakan kipas."* → LED `RX2` atau `TX2` menyala.
-5. *"Hey Google, kunci pintu."* → Servo `D25` bergerak ke `0°` (perintah **buka pintu** lewat suara ditolak otomatis demi keamanan — wajib menggunakan PIN di dashboard).
-6. **Sinkronisasi balik (Web → Google Home):** Ubah status lampu dari tombol di `index.html`, lalu pastikan ikon lampu di aplikasi **Google Home** ikut berubah otomatis.
+4. *"Hey Google, kunci pintu."* → Servo `D25` bergerak ke `0°` (perintah **buka pintu** lewat suara ditolak otomatis demi keamanan — wajib menggunakan PIN di dashboard).
+5. **Sinkronisasi balik (Web → Google Home):** Ubah status lampu dari tombol di `index.html`, lalu pastikan ikon lampu di aplikasi **Google Home** ikut berubah otomatis.
 
 ---
 
