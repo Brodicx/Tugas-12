@@ -1,0 +1,11 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+PubSubClient
+ESP32Servo
+DHT sensor library
+Adafruit Unified Sensor
+LiquidCrystal I2C
+SinricPro
+ArduinoJson
+WebSockets
